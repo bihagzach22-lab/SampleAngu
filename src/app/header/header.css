@@ -1,0 +1,19 @@
+.jumbotron {
+  background-color: #e9ecef; /* Light gray like the sample */
+  padding: 3rem 1rem;        /* Adds vertical and horizontal spacing */
+  text-align: center;        /* Centers all text */
+  margin-bottom: 0;          /* Removes gap below the header */
+}
+
+.jumbotron h1 {
+  font-size: 3.5rem;         /* Similar to Bootstrap display-4 size */
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.jumbotron h3 {
+  font-size: 1.25rem;
+  color: #6c757d;            /* Subtle gray subtitle */
+  font-weight: 300;
+  margin-top: 0;
+}
